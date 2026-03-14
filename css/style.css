@@ -1,0 +1,75 @@
+body{
+    background-color: #f7c8c8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.logo{
+    font-weight: bold;
+    color: #222;
+}
+
+.logo span{
+    color: #e60825; 
+}
+header{
+    background-color: #f0bebe;
+}
+.navbar{
+    background-color: #1e1e1e !important;
+}
+
+.navbar .nav-link{
+    color: #ecac93 !important;
+}
+
+.navbar .nav-link:hover{
+    color: #ff6600 !important;
+}
+.carousel img{
+    border-radius: 8px;
+}
+.container p{
+    font-weight: 500;
+}
+h3{
+    color: #0c0c0c;
+    font-weight: bold;
+}
+
+.col-md-3 h6{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.col-md-3 p{
+    color: #020202;
+}
+.card{
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.precio{
+    color: #ff6600;
+    font-weight: bold;
+    font-size: 18px;
+}
+footer{
+    background-color: #6b5454;
+}
+
+footer h5{
+    color: #ff6600;
+}
+
+footer i{
+    color: white;
+    transition: 0.3s;
+}
+
+footer i:hover{
+    color: #ff6600;
+}
